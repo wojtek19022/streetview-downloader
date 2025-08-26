@@ -1,0 +1,10 @@
+streetview
+pandas
+numpy
+geopandas
+pillow
+matplotlib
+shapely
+asyncio
+futures==2.2.0
+psutil
